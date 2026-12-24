@@ -1,0 +1,33 @@
+[
+ {
+        "key": "BaseUrl",
+        "type": "input",
+        "defaultValue": "",
+        "templateOptions": {
+            "label": "BaseUrl",
+            "description": "The URL of the Keycloak realm, for example: https://<valuecare-host>/auth/realms/<realm-name>",
+            "required": true
+        }
+    },
+    {
+        "key": "ClientId",
+        "type": "input",
+        "defaultValue": "",
+        "templateOptions": {
+            "label": "ClientId",
+            "description": "The OAuth client ID to connect to the API",
+            "required": true
+        }
+    },
+    {
+        "key": "ClientSecret",
+        "type": "input",
+        "defaultValue": "",
+        "templateOptions": {
+            "type": "password",
+            "label": "ClientSecret",
+            "description": "The OAuth client secret to connect to the API",
+            "required": true
+        }
+    }   
+]
